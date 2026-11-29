@@ -16,9 +16,9 @@ departments: department_name TEXT NOT NULL, issue_types TEXT NOT NULL
 tickets: ticket_id INTEGER PRIMARY KEY, issue_description TEXT NOT NULL, assigned_department TEXT NOT NULL, status TEXT NOT NULL
 (100, 'Mouse and keyboard not working', 'Desktop Support', 'Open') 
 
-change requests: request_Id INTEGER PRIMARY KEY AUTO INCREMENT,  issue_description TEXT NOT NULL, reccommended_department TEXT NOT NULL status TEXT NOT NULL DEFAULT 'in progress'
+change requests: request_Id INTEGER PRIMARY KEY AUTO INCREMENT,  issue_description TEXT NOT NULL, reccommended_department TEXT NOT NULL status TEXT NOT NULL DEFAULT 'waiting'
 
-(2, 'User cannot connect to printer', 'Networking', 'in progress')
+(2, 'User cannot connect to printer', 'Networking', 'waiting')
 
 ## Lookup tools (at least two)     -> Week 14 tools.py
 <name>(<arguments>): what it reads. Example question: "..."
@@ -49,9 +49,10 @@ Ask troubleshooting questions when there is not enough information to pick the r
 
 Only state facts that are in tool results or instructions
 
-If you do not know, ask them to contact IT staff member 
 
 If you do not know, say you do not know and ask for more information.
+
+If you do not know, ask them to contact IT staff member 
 
 ## Five sample conversations       -> Week 16 evaluation.py CASES
 1. Customer: "..."   Must: use <tool> / hand off / say "..." / never say "..." / file <n> change(s)
